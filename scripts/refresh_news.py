@@ -64,7 +64,10 @@ def run():
   group=[x for x in ordered if x['category']==category]
   if category=='Fifth Circuit':
    curated={x['url'] for x in json.loads((DATA/'news-seed.json').read_text())}
-   group.sort(key=lambda x:(x['url'] in curated,x['kind']=='Published opinion',x['kind']=='Court announcement',x['date']),reverse=True)
+   # Keep the latest official opinion visible even when it is unpublished.
+   # Preserve editorial and published-opinion priority for the other slots.
+   newest=next((x for x in group if x['publisher']=='U.S. Court of Appeals for the Fifth Circuit' and x['kind'] in ('Published opinion','Unpublished opinion','Court opinion')),None)
+   group.sort(key=lambda x:(x is newest,x['url'] in curated,x['kind']=='Published opinion',x['kind']=='Court announcement',x['date']),reverse=True)
   articles.extend(group[:12 if category=='Fifth Circuit' else 18])
  if not articles:raise ValueError('No recent headlines; retain prior publication')
  result={'checkedAt':now.isoformat(),'articles':articles,'sources':SOURCES,'feedStatus':statuses}
