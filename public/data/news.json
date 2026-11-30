@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T22:30:28.424315+00:00",
+  "checkedAt": "2026-11-30T13:30:41.365872+00:00",
   "articles": [
     {
       "title": "Lavish European travel by Texas’ ex-Juvenile Justice chief contributed to her exit, records show",
@@ -288,14 +288,6 @@
       "url": "https://blog.texasbar.com/2026/11/articles/ethics/professional-ethics-committee-seeks-public-comments-on-proposed-ethics-opinions-5/",
       "category": "Practice",
       "kind": "Ethics proposals"
-    },
-    {
-      "title": "Texas Access to Justice Commission Honors Pro Bono Efforts at New Lawyers Induction Ceremony",
-      "url": "https://blog.texasbar.com/2026/10/articles/news/texas-access-to-justice-commission-honors-pro-bono-efforts-at-new-lawyers-induction-ceremony/",
-      "publisher": "State Bar of Texas",
-      "date": "2026-10-30",
-      "category": "Practice",
-      "kind": "Bar news"
     }
   ],
   "sources": [
@@ -344,35 +336,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-11-29T22:30:28.424315+00:00",
+      "checkedAt": "2026-11-30T13:30:41.365872+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-11-29T22:30:28.424315+00:00",
+      "checkedAt": "2026-11-30T13:30:41.365872+00:00",
       "success": true,
-      "items": 4
+      "items": 2
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-11-29T22:30:28.424315+00:00",
+      "checkedAt": "2026-11-30T13:30:41.365872+00:00",
       "success": true,
       "items": 5
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-11-29T22:30:28.424315+00:00",
+      "checkedAt": "2026-11-30T13:30:41.365872+00:00",
       "success": true,
       "items": 39
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-11-29T22:30:28.424315+00:00",
+      "checkedAt": "2026-11-30T13:30:41.365872+00:00",
       "success": true,
       "items": 4
     }
