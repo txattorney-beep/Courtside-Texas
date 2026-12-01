@@ -1,6 +1,22 @@
 {
-  "checkedAt": "2026-11-30T22:30:33.237836+00:00",
+  "checkedAt": "2026-12-01T14:08:44.231157+00:00",
   "articles": [
+    {
+      "title": "Judge pauses looming execution of ex-Army major who killed 13 at Fort Hood in 2009",
+      "url": "https://www.texastribune.org/2026/11/30/fort-hood-texas-nidal-hasan-military-execution-pause/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-11-30",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Trump nominates former U.S. Rep. Louie Gohmert to be East Texas’ top federal prosecutor",
+      "url": "https://www.texastribune.org/2026/11/30/texas-louie-gohmert-trump-us-attorney-eastern-district-nomination/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-11-30",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Lavish European travel by Texas’ ex-Juvenile Justice chief contributed to her exit, records show",
       "url": "https://www.texastribune.org/2026/11/25/texas-juvenile-justice-department-european-travel-shandra-carter/",
@@ -130,22 +146,6 @@
       "kind": "Reporting"
     },
     {
-      "title": "Texas drops NCAA deceptive-marketing lawsuit",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-13",
-      "url": "https://www.texastribune.org/2026/11/13/texas-ncaa-lawsuit-attorney-general-paxton/",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Election results reshape Texas’ highest courts",
-      "publisher": "Texas Public Radio / The Texas Newsroom",
-      "date": "2026-11-12",
-      "url": "https://www.tpr.org/government-politics/2026-11-12/texas-top-courts-have-democrats-for-first-time-in-years-they-could-reshape-the-legal-system",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
       "title": "26-30086 USA v. Dauzat",
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-30086.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
@@ -176,6 +176,14 @@
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "24-11085 USA v. Reed",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-11085-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-11-30",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-30641 USA v. Woolridge",
@@ -228,14 +236,6 @@
     {
       "title": "24-60281 American Public Health Association v. EPA",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-60281-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-19",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "24-60193 TexasChemistry Council v. EPA",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-60193-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-11-19",
       "category": "Fifth Circuit",
@@ -336,35 +336,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-11-30T22:30:33.237836+00:00",
+      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-11-30T22:30:33.237836+00:00",
+      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
       "success": true,
-      "items": 2
+      "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-11-30T22:30:33.237836+00:00",
+      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
       "success": true,
       "items": 5
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-11-30T22:30:33.237836+00:00",
+      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
       "success": true,
-      "items": 42
+      "items": 27
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-11-30T22:30:33.237836+00:00",
+      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
       "success": true,
       "items": 4
     }
