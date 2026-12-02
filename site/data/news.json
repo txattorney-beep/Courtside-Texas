@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T04:21:27.245950+00:00",
+  "checkedAt": "2026-12-02T11:03:10.608215+00:00",
   "articles": [
     {
       "title": "Trump nominee James Sullivan “not qualified” for federal bench in Texas, American Bar Association says",
@@ -242,6 +242,14 @@
       "kind": "Published opinion"
     },
     {
+      "title": "Sponsored Content: Opinion: Every Freight Broker Now Has a Driver Problem",
+      "url": "https://blog.texasbar.com/2026/12/articles/sponsored-content/sponsored-content-opinion-every-freight-broker-now-has-a-driver-problem/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-02",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
       "title": "Statement regarding State Bar of Texas websites",
       "url": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
       "publisher": "State Bar of Texas",
@@ -344,35 +352,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
+      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
+      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
       "success": true,
       "items": 6
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
+      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
       "success": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
+      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
       "success": true,
-      "items": 32
+      "items": 16
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
+      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
       "success": true,
       "items": 5
     }
