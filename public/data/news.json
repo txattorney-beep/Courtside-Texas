@@ -1,6 +1,30 @@
 {
-  "checkedAt": "2026-12-01T14:08:44.231157+00:00",
+  "checkedAt": "2026-12-02T04:21:27.245950+00:00",
   "articles": [
+    {
+      "title": "Trump nominee James Sullivan “not qualified” for federal bench in Texas, American Bar Association says",
+      "url": "https://www.texastribune.org/2026/12/01/texas-james-sullivan-aba-not-qualified-federal-judge-trump/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-01",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Attorney General-elect Nathan Johnson says he’ll scrutinize Paxton’s tenure, won’t rush to sue Trump",
+      "url": "https://www.texastribune.org/2026/12/01/nathan-johnson-texas-attorney-general-elect-interview/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-01",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Trump drops North Texas judicial nominee blocked by Cornyn, nominates senator’s choice instead",
+      "url": "https://www.texastribune.org/2026/12/01/cornyn-trump-fahey-gaiser-judicial-nomination-northern-district-texas/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-01",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Judge pauses looming execution of ex-Army major who killed 13 at Fort Hood in 2009",
       "url": "https://www.texastribune.org/2026/11/30/fort-hood-texas-nidal-hasan-military-execution-pause/",
@@ -122,34 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "Ken Paxton drops out of doctor’s lawsuit against the Texas Medical Board",
-      "url": "https://www.texastribune.org/2026/11/17/texas-attorney-general-ken-paxton-mary-talley-bowden/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-17",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Shift in Texas leadership offers hope that delayed Austin light rail will gain momentum",
-      "url": "https://www.texastribune.org/2026/11/16/texas-austin-project-connect-light-rail-lawsuit/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-16",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Ken Paxton’s office ends lawsuit seeking to ban Muslim civil rights group in Texas",
-      "url": "https://www.texastribune.org/2026/11/16/texas-cair-ken-paxton-lawsuit-dropped/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-16",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-30086 USA v. Dauzat",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-30086.0.pdf",
+      "title": "26-40112 USA v. Cuevas Marente",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40112.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -176,6 +176,14 @@
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "26-60914 Duarte-Cardozo v. Blanche",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-60914%20Court%20Order.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-01",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "24-11085 USA v. Reed",
@@ -234,12 +242,12 @@
       "kind": "Published opinion"
     },
     {
-      "title": "24-60281 American Public Health Association v. EPA",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-60281-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-19",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
+      "title": "Statement regarding State Bar of Texas websites",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-01",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
       "title": "Texas attorneys provided an estimated 5.3 million pro bono hours in 2025, survey finds",
@@ -336,37 +344,37 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
+      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
+      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
       "success": true,
-      "items": 4
+      "items": 6
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
+      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
       "success": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
+      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
       "success": true,
-      "items": 27
+      "items": 32
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-01T14:08:44.231157+00:00",
+      "checkedAt": "2026-12-02T04:21:27.245950+00:00",
       "success": true,
-      "items": 4
+      "items": 5
     }
   ]
 }
