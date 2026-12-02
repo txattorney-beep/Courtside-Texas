@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T11:03:10.608215+00:00",
+  "checkedAt": "2026-12-02T13:34:37.725284+00:00",
   "articles": [
     {
       "title": "Trump nominee James Sullivan “not qualified” for federal bench in Texas, American Bar Association says",
@@ -352,35 +352,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
+      "checkedAt": "2026-12-02T13:34:37.725284+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
+      "checkedAt": "2026-12-02T13:34:37.725284+00:00",
       "success": true,
       "items": 6
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
+      "checkedAt": "2026-12-02T13:34:37.725284+00:00",
       "success": true,
       "items": 7
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
+      "checkedAt": "2026-12-02T13:34:37.725284+00:00",
       "success": true,
       "items": 16
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-02T11:03:10.608215+00:00",
+      "checkedAt": "2026-12-02T13:34:37.725284+00:00",
       "success": true,
       "items": 5
     }
