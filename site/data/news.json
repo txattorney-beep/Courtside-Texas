@@ -1,9 +1,17 @@
 {
-  "checkedAt": "2026-12-03T13:30:34.416833+00:00",
+  "checkedAt": "2026-12-03T22:32:14.316857+00:00",
   "articles": [
     {
       "title": "Energy permitting overhaul headed to Trump means faster reviews and limits on lawsuits in Texas",
       "url": "https://www.texastribune.org/2026/12/02/texas-federal-energy-permitting-reform-bill-congress-gulf-coast/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-02",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Army says it will execute Nidal Hasan on Saturday for Fort Hood massacre",
+      "url": "https://www.texastribune.org/2026/12/02/texas-fort-hood-execution-nidal-hasan-stay-overruled/",
       "publisher": "The Texas Tribune",
       "date": "2026-12-02",
       "category": "Texas",
@@ -138,18 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "A $3 billion dementia fund languishes a year after Texas voters approved it",
-      "url": "https://www.texastribune.org/2026/11/17/texas-dementia-alzheimers-research-fund-dprit/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-17",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-10335 Grisham v. O'Hare",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-10335.0.pdf",
+      "title": "25-40325 Salazar v. Cirone",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-40325.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -176,6 +176,14 @@
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "26-70014 Wessinger v. Westcott",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-70014-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-03",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "26-60914 Duarte-Cardozo v. Blanche",
@@ -230,14 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-40371-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-11-20",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-60348 NetChoice v. Fitch",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60348-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-19",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
     },
@@ -352,35 +352,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-03T13:30:34.416833+00:00",
+      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
       "success": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-03T13:30:34.416833+00:00",
+      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
       "success": true,
-      "items": 3
+      "items": 5
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-03T13:30:34.416833+00:00",
+      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
       "success": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-03T13:30:34.416833+00:00",
+      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
       "success": true,
-      "items": 25
+      "items": 32
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-03T13:30:34.416833+00:00",
+      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
       "success": true,
       "items": 4
     }
