@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2026-12-03T22:32:14.316857+00:00",
+  "checkedAt": "2026-12-04T02:50:22.791643+00:00",
   "articles": [
+    {
+      "title": "Texas seeks to resurrect school library book ratings law",
+      "url": "https://www.courthousenews.com/texas-seeks-to-resurrect-school-library-book-ratings-law/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-03",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Energy permitting overhaul headed to Trump means faster reviews and limits on lawsuits in Texas",
       "url": "https://www.texastribune.org/2026/12/02/texas-federal-energy-permitting-reform-bill-congress-gulf-coast/",
@@ -134,14 +142,6 @@
       "url": "https://www.texastribune.org/2026/11/18/texas-john-cornyn-trump-judge-gaiser-blocked/",
       "publisher": "The Texas Tribune",
       "date": "2026-11-18",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Ninth Circuit questions tossed expert testimony in AirPods hearing damage case",
-      "url": "https://www.courthousenews.com/ninth-circuit-questions-tossed-expert-testimony-in-airpods-hearing-damage-case/",
-      "publisher": "Courthouse News Service",
-      "date": "2026-11-17",
       "category": "Texas",
       "kind": "Reporting"
     },
@@ -296,14 +296,6 @@
       "url": "https://www.txcourts.gov/supreme/orders-opinions/2026/november/november-13-2026/",
       "category": "Practice",
       "kind": "Official orders"
-    },
-    {
-      "title": "Comments invited on two proposed ethics opinions",
-      "publisher": "State Bar of Texas",
-      "date": "2026-11-03",
-      "url": "https://blog.texasbar.com/2026/11/articles/ethics/professional-ethics-committee-seeks-public-comments-on-proposed-ethics-opinions-5/",
-      "category": "Practice",
-      "kind": "Ethics proposals"
     }
   ],
   "sources": [
@@ -352,35 +344,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
+      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
       "success": true,
       "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
+      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
       "success": true,
-      "items": 5
+      "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
+      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
       "success": true,
       "items": 5
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
+      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
       "success": true,
-      "items": 32
+      "items": 38
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-03T22:32:14.316857+00:00",
+      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
       "success": true,
       "items": 4
     }
