@@ -1,6 +1,22 @@
 {
-  "checkedAt": "2026-12-04T02:50:22.791643+00:00",
+  "checkedAt": "2026-12-04T13:35:19.488954+00:00",
   "articles": [
+    {
+      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office",
+      "url": "https://www.texastribune.org/2026/12/04/texas-ken-paxton-lawsuit-dismissals/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-04",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Texas Republicans built the attorney general’s office into a conservative machine. Now a Democrat inherits it.",
+      "url": "https://www.texastribune.org/2026/12/04/texas-attorney-general-nathan-johnson-democrat-conservative-legal-power/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-04",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Texas seeks to resurrect school library book ratings law",
       "url": "https://www.courthousenews.com/texas-seeks-to-resurrect-school-library-book-ratings-law/",
@@ -126,22 +142,6 @@
       "url": "https://www.texastribune.org/2026/11/20/death-star-bill-texas-supreme-court/",
       "publisher": "The Texas Tribune",
       "date": "2026-11-20",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "A Democrat-led Texas begins to take shape",
-      "url": "https://www.courthousenews.com/a-democrat-led-texas-begins-to-take-shape/",
-      "publisher": "Courthouse News Service",
-      "date": "2026-11-18",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Sen. John Cornyn blocks Trump nominee for federal judge in Texas",
-      "url": "https://www.texastribune.org/2026/11/18/texas-john-cornyn-trump-judge-gaiser-blocked/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-18",
       "category": "Texas",
       "kind": "Reporting"
     },
@@ -344,35 +344,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
+      "checkedAt": "2026-12-04T13:35:19.488954+00:00",
       "success": true,
       "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
+      "checkedAt": "2026-12-04T13:35:19.488954+00:00",
       "success": true,
       "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
+      "checkedAt": "2026-12-04T13:35:19.488954+00:00",
       "success": true,
       "items": 5
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
+      "checkedAt": "2026-12-04T13:35:19.488954+00:00",
       "success": true,
       "items": 38
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-04T02:50:22.791643+00:00",
+      "checkedAt": "2026-12-04T13:35:19.488954+00:00",
       "success": true,
       "items": 4
     }
