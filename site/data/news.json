@@ -1,6 +1,22 @@
 {
-  "checkedAt": "2026-12-05T20:46:31.207677+00:00",
+  "checkedAt": "2026-12-06T02:31:14.521459+00:00",
   "articles": [
+    {
+      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+      "url": "https://www.courthousenews.com/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-05",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+      "url": "https://www.courthousenews.com/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-05",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office",
       "url": "https://www.texastribune.org/2026/12/04/texas-ken-paxton-lawsuit-dismissals/",
@@ -126,22 +142,6 @@
       "url": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/",
       "publisher": "The Texas Tribune",
       "date": "2026-11-21",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Tarrant County Republicans, stung by defeat, are soul-searching and finger-pointing",
-      "url": "https://www.texastribune.org/2026/11/20/texas-tarrant-county-republicans-future-matt-krause/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-20",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Ken Paxton, feds agree to keep razor wire at Texas border for the next 30 years",
-      "url": "https://www.texastribune.org/2026/11/19/texas-border-wire-immigration-ken-paxton/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-20",
       "category": "Texas",
       "kind": "Reporting"
     },
@@ -344,37 +344,37 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-05T20:46:31.207677+00:00",
+      "checkedAt": "2026-12-06T02:31:14.521459+00:00",
       "success": true,
-      "items": 1
+      "items": 3
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-05T20:46:31.207677+00:00",
+      "checkedAt": "2026-12-06T02:31:14.521459+00:00",
       "success": true,
       "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-05T20:46:31.207677+00:00",
+      "checkedAt": "2026-12-06T02:31:14.521459+00:00",
       "success": true,
       "items": 5
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-05T20:46:31.207677+00:00",
+      "checkedAt": "2026-12-06T02:31:14.521459+00:00",
       "success": true,
       "items": 44
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-05T20:46:31.207677+00:00",
+      "checkedAt": "2026-12-06T02:31:14.521459+00:00",
       "success": true,
-      "items": 4
+      "items": 3
     }
   ]
 }
