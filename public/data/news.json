@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+  "checkedAt": "2026-12-08T23:40:45.976643+00:00",
   "articles": [
+    {
+      "title": "Honduran man shot by ICE agent in San Antonio has regained consciousness, lawyer says",
+      "url": "https://www.texastribune.org/2026/12/08/ice-shooting-san-antonio-jose-izaguirre-medical-condition/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-08",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Melissa Lucio’s attorneys fight attempt to schedule her execution",
       "url": "https://www.texastribune.org/2026/12/07/texas-melissa-lucio-execution-date-cameron-county/",
@@ -138,18 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "Texas Supreme Court dismisses challenge to abortion restrictions",
-      "url": "https://www.texastribune.org/2026/11/23/texas-abortion-lawsuit-dismissal-heartbeat-act/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-24",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-50403 Castro v. Thornton",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-50403.0.pdf",
+      "title": "26-50075 USA v. Padilla",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-50075.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -176,6 +176,22 @@
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-40355 USA v. Alvey",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40355-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-08",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "26-40211 Cooley v. Union Pacific Railroad",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-40211-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-08",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-50481 Texas Association v. Blanche",
@@ -226,20 +242,12 @@
       "kind": "Published opinion"
     },
     {
-      "title": "26-60914 Duarte-Cardozo v. Blanche",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-60914%20Court%20Order.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-01",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "24-11085 USA v. Reed",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-11085-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-30",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
+      "title": "Deborah Hankinson reappointed chair of Texas Access to Justice Foundation Board of Directors",
+      "url": "https://blog.texasbar.com/2026/12/articles/access-to-justice/deborah-hankinson-reappointed-chair-of-texas-access-to-justice-foundation-board-of-directors/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-08",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
       "title": "New filing verification requirements take effect Jan. 1",
@@ -384,35 +392,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
       "success": true,
-      "items": 5
+      "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
       "success": true,
-      "items": 59
+      "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
       "success": true,
       "items": 3
     }
