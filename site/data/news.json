@@ -1,6 +1,30 @@
 {
-  "checkedAt": "2026-12-07T02:45:06.368322+00:00",
+  "checkedAt": "2026-12-08T02:25:30.489317+00:00",
   "articles": [
+    {
+      "title": "Melissa Lucio’s attorneys fight attempt to schedule her execution",
+      "url": "https://www.texastribune.org/2026/12/07/texas-melissa-lucio-execution-date-cameron-county/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-07",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Bexar County district attorney investigating ICE shooting of Honduran immigrant in San Antonio",
+      "url": "https://www.texastribune.org/2026/12/07/ice-shooting-san-antonio-investigation-texas-bexar/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-07",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Nathan Johnson names first assistant, solicitor general as his attorney general’s office takes shape",
+      "url": "https://www.texastribune.org/2026/12/07/texas-attorney-general-nathan-johnson-leadership-team-first-assistant/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-07",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
       "url": "https://www.courthousenews.com/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says/",
@@ -122,34 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "State dismisses lawsuit against Latino voting group Jolt Initiative",
-      "url": "https://www.texastribune.org/2026/11/20/texas-attorney-general-ken-paxton-jolt-initiaitive/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-21",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Texas drops abortion pill lawsuits against out-of-state medical providers",
-      "url": "https://www.texastribune.org/2026/11/20/texas-paxton-abortion-pill-lawsuits-dropped-california-delaware/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-21",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Feds admit in court filing that Austin man who was deported held dual citizenship",
-      "url": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-21",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "25-30411 USA v. Cooper",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-30411.0.pdf",
+      "title": "26-50403 Castro v. Thornton",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-50403.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -176,6 +176,38 @@
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-50481 Texas Association v. Blanche",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50481-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-07",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "25-40724 USA v. Vazquez-Granados",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40724-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-07",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "26-60051 Matterhorn Express Pipeline, L.L.C. v. FERC",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-60051-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-07",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "25-60487 Matterhorn Exp Pipeline v. FERC",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60487-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-07",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "24-20508 USA v. Amaya-Zeron",
@@ -210,40 +242,48 @@
       "kind": "Published opinion"
     },
     {
-      "title": "25-30641 USA v. Woolridge",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-30641-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-25",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
+      "title": "New filing verification requirements take effect Jan. 1",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/new-filing-verification-requirements-take-effect-jan-1/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-07",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
-      "title": "26-30355 Gonzalez v. Federal Bureau of Prisons",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-30355-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-25",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
+      "title": "State Bar website and services restored",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/state-bar-website-and-services-restored/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-03",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
-      "title": "25-30201 Medco Energi v. Cantor",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-30201-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-25",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "24-10386 State of Texas v. Blanche",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-10386-CV1.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-20",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
+      "title": "Nadelle Grossman appointed dean of St. Mary’s University School of Law",
+      "url": "https://blog.texasbar.com/2026/12/articles/law-schools/nadelle-grossman-appointed-dean-of-st-marys-university-school-of-law/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-03",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
       "title": "Sponsored Content: Opinion: Every Freight Broker Now Has a Driver Problem",
       "url": "https://blog.texasbar.com/2026/12/articles/sponsored-content/sponsored-content-opinion-every-freight-broker-now-has-a-driver-problem/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-02",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
+      "title": "Dallas Volunteer Attorney Program hosts free legal clinics in December",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/dallas-volunteer-attorney-program-hosts-free-legal-clinics-in-december-3/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-02",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
+      "title": "Dallas Bar Association hosts e-clinics in December",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/dallas-bar-association-hosts-e-clinics-in-december-2/",
       "publisher": "State Bar of Texas",
       "date": "2026-12-02",
       "category": "Practice",
@@ -344,35 +384,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-07T02:45:06.368322+00:00",
+      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
       "success": true,
-      "items": 3
+      "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-07T02:45:06.368322+00:00",
-      "success": true,
-      "items": 4
-    },
-    {
-      "source": "State Bar of Texas",
-      "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-07T02:45:06.368322+00:00",
+      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
       "success": true,
       "items": 5
     },
     {
+      "source": "State Bar of Texas",
+      "feed": "https://blog.texasbar.com/feed/",
+      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
+      "success": true,
+      "items": 10
+    },
+    {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-07T02:45:06.368322+00:00",
+      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
       "success": true,
-      "items": 44
+      "items": 59
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-07T02:45:06.368322+00:00",
+      "checkedAt": "2026-12-08T02:25:30.489317+00:00",
       "success": true,
       "items": 3
     }
