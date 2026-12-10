@@ -1,6 +1,22 @@
 {
-  "checkedAt": "2026-12-08T23:40:45.976643+00:00",
+  "checkedAt": "2026-12-10T03:26:45.900089+00:00",
   "articles": [
+    {
+      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide",
+      "url": "https://www.texastribune.org/2026/12/09/daca-challenge-texas-paxton-immigration/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-09",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Trump administration takes landowners to court over Big Bend wall",
+      "url": "https://www.texastribune.org/2026/12/09/texas-big-bend-border-wall-lawsuits-landowners/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-09",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Honduran man shot by ICE agent in San Antonio has regained consciousness, lawyer says",
       "url": "https://www.texastribune.org/2026/12/08/ice-shooting-san-antonio-jose-izaguirre-medical-condition/",
@@ -130,26 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "Trump nominates former U.S. Rep. Louie Gohmert to be East Texas’ top federal prosecutor",
-      "url": "https://www.texastribune.org/2026/11/30/texas-louie-gohmert-trump-us-attorney-eastern-district-nomination/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-30",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Lavish European travel by Texas’ ex-Juvenile Justice chief contributed to her exit, records show",
-      "url": "https://www.texastribune.org/2026/11/25/texas-juvenile-justice-department-european-travel-shandra-carter/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-11-25",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-50075 USA v. Padilla",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-50075.0.pdf",
+      "title": "26-40284 USA v. Guevara",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40284.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -178,6 +178,14 @@
       "kind": "Unpublished opinion"
     },
     {
+      "title": "26-20560 Frankfort v. Metropolis Technologies",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-20560-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-09",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
       "title": "25-40355 USA v. Alvey",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40355-CR0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
@@ -188,6 +196,22 @@
     {
       "title": "26-40211 Cooley v. Union Pacific Railroad",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-40211-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-08",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "25-30677 Greater Guide v. SAPS",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-30677-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-08",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "26-50030 USA v. Flores-Ordonez",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-50030-CR0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-08",
       "category": "Fifth Circuit",
@@ -214,30 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-60051-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-07",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-60487 Matterhorn Exp Pipeline v. FERC",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60487-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-07",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "24-20508 USA v. Amaya-Zeron",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-20508-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-04",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "26-70014 Wessinger v. Westcott",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-70014-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-03",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
     },
@@ -392,35 +392,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
+      "checkedAt": "2026-12-10T03:26:45.900089+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
+      "checkedAt": "2026-12-10T03:26:45.900089+00:00",
       "success": true,
-      "items": 4
+      "items": 5
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
+      "checkedAt": "2026-12-10T03:26:45.900089+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
+      "checkedAt": "2026-12-10T03:26:45.900089+00:00",
       "success": true,
       "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-08T23:40:45.976643+00:00",
+      "checkedAt": "2026-12-10T03:26:45.900089+00:00",
       "success": true,
       "items": 3
     }
