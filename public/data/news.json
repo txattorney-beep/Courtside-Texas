@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T06:02:17.662950+00:00",
+  "checkedAt": "2026-12-12T06:00:00.740445+00:00",
   "articles": [
     {
       "title": "Texas denies Austin ISD’s appeals, triggering state intervention law. What happens next?",
@@ -146,10 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "23-50162 UMG Recordings v. Grande Comm",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/23/23-50162.0.pdf",
+      "title": "25-50984 USA v. Martinez",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-50984.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -176,6 +176,14 @@
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-40497 USA v. Houze",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40497-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-11",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-60424 USA v. Anderson",
@@ -234,12 +242,44 @@
       "kind": "Published opinion"
     },
     {
-      "title": "25-50481 Texas Association v. Blanche",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50481-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-07",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
+      "title": "Solo, Not Alone: Wellness in Solo Practice",
+      "url": "https://blog.texasbar.com/2026/12/articles/podcast/solo-not-alone-wellness-in-solo-practice/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-11",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
+      "title": "State Commission on Judicial Conduct releases annual report",
+      "url": "https://blog.texasbar.com/2026/12/articles/uncategorized/state-commission-on-judicial-conduct-releases-annual-report-5/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-09",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
+      "title": "Professional Ethics Committee seeks public comments on proposed ethics opinion",
+      "url": "https://blog.texasbar.com/2026/12/articles/ethics/professional-ethics-committee-seeks-public-comments-on-proposed-ethics-opinion-8/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-09",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
+      "title": "State Bar of Texas 2027 president-elect nominees announced",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/state-bar-of-texas-2027-president-elect-nominees-announced/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-09",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
+      "title": "Sponsored Content: What complete legal accounting software actually requires",
+      "url": "https://blog.texasbar.com/2026/12/articles/sponsored-content/sponsored-content-what-complete-legal-accounting-software-actually-requires/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-09",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
       "title": "Deborah Hankinson reappointed chair of Texas Access to Justice Foundation Board of Directors",
@@ -392,35 +432,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-11T06:02:17.662950+00:00",
+      "checkedAt": "2026-12-12T06:00:00.740445+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-11T06:02:17.662950+00:00",
+      "checkedAt": "2026-12-12T06:00:00.740445+00:00",
       "success": true,
-      "items": 4
+      "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-11T06:02:17.662950+00:00",
+      "checkedAt": "2026-12-12T06:00:00.740445+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-11T06:02:17.662950+00:00",
+      "checkedAt": "2026-12-12T06:00:00.740445+00:00",
       "success": true,
       "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-11T06:02:17.662950+00:00",
+      "checkedAt": "2026-12-12T06:00:00.740445+00:00",
       "success": true,
       "items": 4
     }
