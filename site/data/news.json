@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T04:46:37.289669+00:00",
+  "checkedAt": "2026-12-14T03:54:49.682319+00:00",
   "articles": [
     {
       "title": "Texas denies Austin ISD’s appeals, triggering state intervention law. What happens next?",
@@ -154,30 +154,6 @@
       "kind": "Unpublished opinion"
     },
     {
-      "title": "Fifth Circuit affirms dismissal of vaccine-trial False Claims Act suit",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-13",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-40564-CV0.pdf",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "Fifth Circuit affirms jurisdictional dismissal in Highland recusal dispute",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-13",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-10012.0.pdf",
-      "category": "Fifth Circuit",
-      "kind": "Unpublished opinion"
-    },
-    {
-      "title": "Fifth Circuit revisits defense-cost coverage in asbestos dispute",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-13",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-10958.0.pdf",
-      "category": "Fifth Circuit",
-      "kind": "Unpublished opinion"
-    },
-    {
       "title": "25-40497 USA v. Houze",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40497-CR0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
@@ -240,6 +216,30 @@
       "date": "2026-12-08",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
+    },
+    {
+      "title": "Notice - Payments",
+      "url": "https://www.ca5.uscourts.gov/news/notice-payments",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-10",
+      "category": "Fifth Circuit",
+      "kind": "Court announcement"
+    },
+    {
+      "title": "Updated Rules Documents",
+      "url": "https://www.ca5.uscourts.gov/news/updated-rules-documents",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-01",
+      "category": "Fifth Circuit",
+      "kind": "Court announcement"
+    },
+    {
+      "title": "Increase in Miscellaneous Fee Schedule - The Judicial Conference has directed fee changes Effective December 1, 2026.",
+      "url": "https://www.ca5.uscourts.gov/news/increase-in-miscellaneous-fee-schedule-the-judicial-conference-has-directed-fee-changes-effective-december-1-2026",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-11-17",
+      "category": "Fifth Circuit",
+      "kind": "Court announcement"
     },
     {
       "title": "Solo, Not Alone: Wellness in Solo Practice",
@@ -368,22 +368,6 @@
       "date": "2026-11-16",
       "category": "Practice",
       "kind": "Bar news"
-    },
-    {
-      "title": "State Bar podcast examines the role of jury trials",
-      "publisher": "State Bar of Texas",
-      "date": "2026-11-13",
-      "url": "https://blog.texasbar.com/2026/11/articles/podcast/is-the-jury-trial-still-relevant-in-modern-litigation/",
-      "category": "Practice",
-      "kind": "Podcast"
-    },
-    {
-      "title": "Texas Supreme Court releases November 13 orders",
-      "publisher": "Supreme Court of Texas",
-      "date": "2026-11-13",
-      "url": "https://www.txcourts.gov/supreme/orders-opinions/2026/november/november-13-2026/",
-      "category": "Practice",
-      "kind": "Official orders"
     }
   ],
   "sources": [
@@ -432,35 +416,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-13T04:46:37.289669+00:00",
+      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-13T04:46:37.289669+00:00",
+      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
       "success": true,
       "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-13T04:46:37.289669+00:00",
+      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-13T04:46:37.289669+00:00",
+      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
       "success": true,
       "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-13T04:46:37.289669+00:00",
+      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
       "success": true,
       "items": 4
     }
