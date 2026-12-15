@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T03:54:49.682319+00:00",
+  "checkedAt": "2026-12-15T10:13:21.498761+00:00",
   "articles": [
     {
       "title": "Texas denies Austin ISD’s appeals, triggering state intervention law. What happens next?",
@@ -146,12 +146,28 @@
       "kind": "Reporting"
     },
     {
-      "title": "25-50984 USA v. Martinez",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-50984.0.pdf",
+      "title": "26-60436 Martinez v. Blanche",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-60436.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-60304 LA Pub Svc Cmsn v. FERC",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60304-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-14",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "25-50580 M.A.P.S. v. Angel Garite",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50580-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-14",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-40497 USA v. Houze",
@@ -222,22 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/news/notice-payments",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-10",
-      "category": "Fifth Circuit",
-      "kind": "Court announcement"
-    },
-    {
-      "title": "Updated Rules Documents",
-      "url": "https://www.ca5.uscourts.gov/news/updated-rules-documents",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-01",
-      "category": "Fifth Circuit",
-      "kind": "Court announcement"
-    },
-    {
-      "title": "Increase in Miscellaneous Fee Schedule - The Judicial Conference has directed fee changes Effective December 1, 2026.",
-      "url": "https://www.ca5.uscourts.gov/news/increase-in-miscellaneous-fee-schedule-the-judicial-conference-has-directed-fee-changes-effective-december-1-2026",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-11-17",
       "category": "Fifth Circuit",
       "kind": "Court announcement"
     },
@@ -416,35 +416,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
+      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
+      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
       "success": true,
-      "items": 3
+      "items": 2
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
+      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
+      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
       "success": true,
       "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-14T03:54:49.682319+00:00",
+      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
       "success": true,
       "items": 4
     }
