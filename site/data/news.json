@@ -1,9 +1,33 @@
 {
-  "checkedAt": "2026-12-16T06:02:15.594728+00:00",
+  "checkedAt": "2026-12-16T21:17:56.710008+00:00",
   "articles": [
     {
       "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water",
       "url": "https://www.texastribune.org/2026/12/15/texas-detention-center-unsafe-water-corecivic-families-immigration/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-16",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Trump administration sues Houston over order limiting police cooperation with ICE",
+      "url": "https://www.courthousenews.com/trump-administration-sues-houston-over-order-limiting-police-cooperation-with-ice/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-16",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Venezuelan delivery driver shot by ICE officer in Austin pleads guilty to assault",
+      "url": "https://www.texastribune.org/2026/12/16/texas-austin-ice-shooting-guilty-plea/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-16",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Trump administration sues Houston over limits on police cooperation with ICE",
+      "url": "https://www.texastribune.org/2026/12/16/ice-houston-police-cooperation-lawsuit/",
       "publisher": "The Texas Tribune",
       "date": "2026-12-16",
       "category": "Texas",
@@ -122,36 +146,20 @@
       "kind": "Reporting"
     },
     {
-      "title": "Energy permitting overhaul headed to Trump means faster reviews and limits on lawsuits in Texas",
-      "url": "https://www.texastribune.org/2026/12/02/texas-federal-energy-permitting-reform-bill-congress-gulf-coast/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-02",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Army says it will execute Nidal Hasan on Saturday for Fort Hood massacre",
-      "url": "https://www.texastribune.org/2026/12/02/texas-fort-hood-execution-nidal-hasan-stay-overruled/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-02",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Trump nominee James Sullivan “not qualified” for federal bench in Texas, American Bar Association says",
-      "url": "https://www.texastribune.org/2026/12/01/texas-james-sullivan-aba-not-qualified-federal-judge-trump/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-01",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-30088 USA v. Rivera Zayas",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-30088.0.pdf",
+      "title": "26-40368 USA v. Jimenez-Garcia",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40368.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-40755 State of Texas v. Johnson & Johnson",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40755-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-16",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-60280 Olivarez Arreaga v. Blanche",
@@ -228,14 +236,6 @@
     {
       "title": "26-40211 Cooley v. Union Pacific Railroad",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-40211-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-08",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-30677 Greater Guide v. SAPS",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-30677-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-08",
       "category": "Fifth Circuit",
@@ -416,37 +416,37 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
+      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
       "success": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
+      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
       "success": true,
-      "items": 2
+      "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
+      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
+      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
       "success": true,
-      "items": 60
+      "items": 58
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
+      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
       "success": true,
-      "items": 4
+      "items": 5
     }
   ]
 }
