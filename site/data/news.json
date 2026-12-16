@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2026-12-15T10:13:21.498761+00:00",
+  "checkedAt": "2026-12-16T06:02:15.594728+00:00",
   "articles": [
+    {
+      "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water",
+      "url": "https://www.texastribune.org/2026/12/15/texas-detention-center-unsafe-water-corecivic-families-immigration/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-16",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Texas denies Austin ISD’s appeals, triggering state intervention law. What happens next?",
       "url": "https://www.texastribune.org/2026/12/10/austin-isd-texas-school-ratings-takeover-law/",
@@ -138,20 +146,28 @@
       "kind": "Reporting"
     },
     {
-      "title": "Attorney General-elect Nathan Johnson says he’ll scrutinize Paxton’s tenure, won’t rush to sue Trump",
-      "url": "https://www.texastribune.org/2026/12/01/nathan-johnson-texas-attorney-general-elect-interview/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-01",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-60436 Martinez v. Blanche",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-60436.0.pdf",
+      "title": "26-30088 USA v. Rivera Zayas",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-30088.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-60280 Olivarez Arreaga v. Blanche",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60280-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-15",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "25-30268 USA v. Sawyer",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-30268-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-15",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-60304 LA Pub Svc Cmsn v. FERC",
@@ -224,22 +240,6 @@
       "date": "2026-12-08",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
-    },
-    {
-      "title": "26-50030 USA v. Flores-Ordonez",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-50030-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-08",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "Notice - Payments",
-      "url": "https://www.ca5.uscourts.gov/news/notice-payments",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-10",
-      "category": "Fifth Circuit",
-      "kind": "Court announcement"
     },
     {
       "title": "Solo, Not Alone: Wellness in Solo Practice",
@@ -416,35 +416,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
+      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
+      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
       "success": true,
       "items": 2
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
+      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
+      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
       "success": true,
       "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-15T10:13:21.498761+00:00",
+      "checkedAt": "2026-12-16T06:02:15.594728+00:00",
       "success": true,
       "items": 4
     }
