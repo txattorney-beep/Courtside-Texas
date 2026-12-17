@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T01:51:25.760837+00:00",
+  "checkedAt": "2026-12-17T17:59:08.279687+00:00",
   "articles": [
     {
       "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water",
@@ -408,37 +408,37 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
+      "checkedAt": "2026-12-17T17:59:08.279687+00:00",
       "success": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
+      "checkedAt": "2026-12-17T17:59:08.279687+00:00",
       "success": true,
       "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
+      "checkedAt": "2026-12-17T17:59:08.279687+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
+      "checkedAt": "2026-12-17T17:59:08.279687+00:00",
       "success": true,
-      "items": 60
+      "items": 51
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
+      "checkedAt": "2026-12-17T17:59:08.279687+00:00",
       "success": true,
-      "items": 5
+      "items": 3
     }
   ]
 }
