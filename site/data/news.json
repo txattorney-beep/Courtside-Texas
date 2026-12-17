@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T21:17:56.710008+00:00",
+  "checkedAt": "2026-12-17T01:51:25.760837+00:00",
   "articles": [
     {
       "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water",
@@ -18,7 +18,7 @@
       "kind": "Reporting"
     },
     {
-      "title": "Venezuelan delivery driver shot by ICE officer in Austin pleads guilty to assault",
+      "title": "Venezuelan man shot by ICE officer in Austin pleads guilty, gets no additional jail time",
       "url": "https://www.texastribune.org/2026/12/16/texas-austin-ice-shooting-guilty-plea/",
       "publisher": "The Texas Tribune",
       "date": "2026-12-16",
@@ -162,6 +162,14 @@
       "kind": "Published opinion"
     },
     {
+      "title": "24-60509 Stanford v. Brandon Nursing",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-60509-CV1.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-16",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
       "title": "25-60280 Olivarez Arreaga v. Blanche",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60280-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
@@ -228,14 +236,6 @@
     {
       "title": "25-40355 USA v. Alvey",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40355-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-08",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "26-40211 Cooley v. Union Pacific Railroad",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-40211-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-08",
       "category": "Fifth Circuit",
@@ -360,14 +360,6 @@
       "date": "2026-11-18",
       "category": "Practice",
       "kind": "Bar news"
-    },
-    {
-      "title": "You’ve Got a Military Client. Now What?",
-      "url": "https://blog.texasbar.com/2026/11/articles/podcast/youve-got-a-military-client-now-what/",
-      "publisher": "State Bar of Texas",
-      "date": "2026-11-16",
-      "category": "Practice",
-      "kind": "Bar news"
     }
   ],
   "sources": [
@@ -416,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
+      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
       "success": true,
       "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
+      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
       "success": true,
       "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
+      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
+      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
       "success": true,
-      "items": 58
+      "items": 60
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-16T21:17:56.710008+00:00",
+      "checkedAt": "2026-12-17T01:51:25.760837+00:00",
       "success": true,
       "items": 5
     }
