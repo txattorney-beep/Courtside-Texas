@@ -1,10 +1,18 @@
 {
-  "checkedAt": "2026-12-19T00:46:39.030832+00:00",
+  "checkedAt": "2026-12-19T17:13:31.397398+00:00",
   "articles": [
     {
       "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
       "url": "https://www.courthousenews.com/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
       "publisher": "Courthouse News Service",
+      "date": "2026-12-19",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "U.S. Senate swears in recently-defeated Justice James Sullivan to federal bench",
+      "url": "https://www.texastribune.org/2026/12/19/texas-justice-james-sullivan-us-senate-trump/",
+      "publisher": "The Texas Tribune",
       "date": "2026-12-19",
       "category": "Texas",
       "kind": "Reporting"
@@ -138,14 +146,6 @@
       "kind": "Reporting"
     },
     {
-      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office",
-      "url": "https://www.texastribune.org/2026/12/04/texas-ken-paxton-lawsuit-dismissals/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-04",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
       "title": "26-10460 USA v. Carballo-Gil",
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-10460.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
@@ -240,6 +240,14 @@
       "date": "2026-12-10",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
+    },
+    {
+      "title": "Dallas Volunteer Attorney Program hosts free legal clinics in January",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/dallas-volunteer-attorney-program-hosts-free-legal-clinics-in-january-3/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-17",
+      "category": "Practice",
+      "kind": "Bar news"
     },
     {
       "title": "Solo, Not Alone: Wellness in Solo Practice",
@@ -400,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-19T00:46:39.030832+00:00",
+      "checkedAt": "2026-12-19T17:13:31.397398+00:00",
       "success": true,
       "items": 2
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-19T00:46:39.030832+00:00",
+      "checkedAt": "2026-12-19T17:13:31.397398+00:00",
       "success": true,
-      "items": 3
+      "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-19T00:46:39.030832+00:00",
+      "checkedAt": "2026-12-19T17:13:31.397398+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-19T00:46:39.030832+00:00",
+      "checkedAt": "2026-12-19T17:13:31.397398+00:00",
       "success": true,
-      "items": 58
+      "items": 48
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-19T00:46:39.030832+00:00",
+      "checkedAt": "2026-12-19T17:13:31.397398+00:00",
       "success": true,
       "items": 3
     }
