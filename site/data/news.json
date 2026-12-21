@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T00:34:10.722983+00:00",
+  "checkedAt": "2026-12-21T21:12:38.683274+00:00",
   "articles": [
     {
       "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
@@ -146,10 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "26-10460 USA v. Carballo-Gil",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-10460.0.pdf",
+      "title": "25-40369 USA v. Chavez",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-40369.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -400,37 +400,37 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-21T00:34:10.722983+00:00",
+      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
       "success": true,
-      "items": 2
+      "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-21T00:34:10.722983+00:00",
+      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
       "success": true,
-      "items": 4
+      "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-21T00:34:10.722983+00:00",
+      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-21T00:34:10.722983+00:00",
+      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
       "success": true,
-      "items": 48
+      "items": 55
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-21T00:34:10.722983+00:00",
+      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
       "success": true,
-      "items": 3
+      "items": 4
     }
   ]
 }
