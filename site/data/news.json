@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T21:12:38.683274+00:00",
+  "checkedAt": "2026-12-22T02:47:35.938440+00:00",
   "articles": [
     {
       "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
@@ -242,6 +242,14 @@
       "kind": "Published opinion"
     },
     {
+      "title": "Court Invites Comments on Revised Nonlawyer Legal Services Rules",
+      "url": "https://blog.texasbar.com/2026/12/articles/news/supreme-court-of-texas-invites-comments-on-revised-nonlawyer-legal-services-rules/",
+      "publisher": "State Bar of Texas",
+      "date": "2026-12-21",
+      "category": "Practice",
+      "kind": "Bar news"
+    },
+    {
       "title": "Dallas Volunteer Attorney Program hosts free legal clinics in January",
       "url": "https://blog.texasbar.com/2026/12/articles/news/dallas-volunteer-attorney-program-hosts-free-legal-clinics-in-january-3/",
       "publisher": "State Bar of Texas",
@@ -400,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
+      "checkedAt": "2026-12-22T02:47:35.938440+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
+      "checkedAt": "2026-12-22T02:47:35.938440+00:00",
       "success": true,
       "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
+      "checkedAt": "2026-12-22T02:47:35.938440+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
+      "checkedAt": "2026-12-22T02:47:35.938440+00:00",
       "success": true,
-      "items": 55
+      "items": 57
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-21T21:12:38.683274+00:00",
+      "checkedAt": "2026-12-22T02:47:35.938440+00:00",
       "success": true,
       "items": 4
     }
