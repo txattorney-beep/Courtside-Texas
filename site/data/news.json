@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2026-12-23T01:32:00.118380+00:00",
+  "checkedAt": "2026-12-23T19:12:34.874713+00:00",
   "articles": [
+    {
+      "title": "A bowel disease often kills babies. This is life for a Texas toddler who survived.",
+      "url": "https://www.texastribune.org/2026/12/23/texas-toddler-necrotizing-enterocolitis-premature-babies-formula-lawsuit/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-23",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
       "url": "https://www.courthousenews.com/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay/",
@@ -138,18 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-      "url": "https://www.courthousenews.com/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says/",
-      "publisher": "Courthouse News Service",
-      "date": "2026-12-05",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-10412 USA v. Tanner",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-10412.0.pdf",
+      "title": "26-40157 USA v. Flores",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40157.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -408,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-23T01:32:00.118380+00:00",
+      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-23T01:32:00.118380+00:00",
+      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
       "success": true,
-      "items": 2
+      "items": 3
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-23T01:32:00.118380+00:00",
+      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-23T01:32:00.118380+00:00",
+      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
       "success": true,
-      "items": 45
+      "items": 42
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-23T01:32:00.118380+00:00",
+      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
       "success": true,
       "items": 4
     }
