@@ -1,9 +1,49 @@
 {
-  "checkedAt": "2026-12-23T19:12:34.874713+00:00",
+  "checkedAt": "2026-12-24T01:39:05.230231+00:00",
   "articles": [
     {
       "title": "A bowel disease often kills babies. This is life for a Texas toddler who survived.",
       "url": "https://www.texastribune.org/2026/12/23/texas-toddler-necrotizing-enterocolitis-premature-babies-formula-lawsuit/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-23",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Texas wins $8.9M judgment against would-be utopian",
+      "url": "https://www.courthousenews.com/texas-wins-8-9m-judgment-against-would-be-utopian/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-23",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "TikTok’s parental controls violate Texas law",
+      "url": "https://www.courthousenews.com/tiktoks-parental-controls-violate-texas-law/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-23",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Texas to get $127.5 million from Roblox, GM after settling privacy lawsuits",
+      "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-23",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Justice Department will seek Texas voters’ personal information as it launches probe into registration failure",
+      "url": "https://www.texastribune.org/2026/12/23/justice-department-texas-voter-roll-registration-delay-2026-election/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-23",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Feds release Austin man shot by ICE officer to Travis County prosecutors",
+      "url": "https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/",
       "publisher": "The Texas Tribune",
       "date": "2026-12-23",
       "category": "Texas",
@@ -106,52 +146,20 @@
       "kind": "Reporting"
     },
     {
-      "title": "Trump administration takes landowners to court over Big Bend wall",
-      "url": "https://www.texastribune.org/2026/12/09/texas-big-bend-border-wall-lawsuits-landowners/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-09",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Honduran man shot by ICE agent in San Antonio has regained consciousness, lawyer says",
-      "url": "https://www.texastribune.org/2026/12/08/ice-shooting-san-antonio-jose-izaguirre-medical-condition/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-08",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Melissa Lucio’s attorneys fight attempt to schedule her execution",
-      "url": "https://www.texastribune.org/2026/12/07/texas-melissa-lucio-execution-date-cameron-county/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-07",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Bexar County district attorney investigating ICE shooting of Honduran immigrant in San Antonio",
-      "url": "https://www.texastribune.org/2026/12/07/ice-shooting-san-antonio-investigation-texas-bexar/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-07",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Nathan Johnson names first assistant, solicitor general as his attorney general’s office takes shape",
-      "url": "https://www.texastribune.org/2026/12/07/texas-attorney-general-nathan-johnson-leadership-team-first-assistant/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-07",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
       "title": "26-40157 USA v. Flores",
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40157.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-23",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "23-30925 Acdmy of Allergy v. LA Health Service",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/23/23-30925-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-23",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "24-30539 Cantium v. FDF Energy Services",
@@ -230,14 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50580-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-14",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-40497 USA v. Houze",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40497-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-11",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
     },
@@ -408,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
+      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
       "success": true,
-      "items": 0
+      "items": 2
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
+      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
       "success": true,
-      "items": 3
+      "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
+      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
+      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
       "success": true,
-      "items": 42
+      "items": 49
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-23T19:12:34.874713+00:00",
+      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
       "success": true,
       "items": 4
     }
