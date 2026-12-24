@@ -1,6 +1,22 @@
 {
-  "checkedAt": "2026-12-24T01:39:05.230231+00:00",
+  "checkedAt": "2026-12-24T19:03:10.319646+00:00",
   "articles": [
+    {
+      "title": "A Texas teen’s heart stopped after years of drinking Monster. The company fought his lawsuit with research it sponsored.",
+      "url": "https://www.texastribune.org/2026/12/24/texas-monster-energy-drink-2018-lawsuit-ruling/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-24",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
+    {
+      "title": "Hand recount of Texas House race finds Republican won by five votes",
+      "url": "https://www.texastribune.org/2026/12/23/texas-house-district-61-keresa-richardson-brittany-black-recount/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-24",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "A bowel disease often kills babies. This is life for a Texas toddler who survived.",
       "url": "https://www.texastribune.org/2026/12/23/texas-toddler-necrotizing-enterocolitis-premature-babies-formula-lawsuit/",
@@ -130,28 +146,20 @@
       "kind": "Reporting"
     },
     {
-      "title": "Melissa Lucio’s execution date set for April amid long-running claims of innocence",
-      "url": "https://www.texastribune.org/2026/12/10/texas-melissa-lucio-execution-date-set/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-10",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide",
-      "url": "https://www.texastribune.org/2026/12/09/daca-challenge-texas-paxton-immigration/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-09",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "26-40157 USA v. Flores",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40157.0.pdf",
+      "title": "26-40393 USA v. Citizen",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40393.0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "25-11332 USA v. Hockridge",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-11332-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-24",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "23-30925 Acdmy of Allergy v. LA Health Service",
@@ -228,14 +236,6 @@
     {
       "title": "25-60304 LA Pub Svc Cmsn v. FERC",
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60304-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-14",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-50580 M.A.P.S. v. Angel Garite",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50580-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-14",
       "category": "Fifth Circuit",
@@ -408,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
+      "checkedAt": "2026-12-24T19:03:10.319646+00:00",
       "success": true,
-      "items": 2
+      "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
+      "checkedAt": "2026-12-24T19:03:10.319646+00:00",
       "success": true,
-      "items": 4
+      "items": 6
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
+      "checkedAt": "2026-12-24T19:03:10.319646+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
+      "checkedAt": "2026-12-24T19:03:10.319646+00:00",
       "success": true,
-      "items": 49
+      "items": 45
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-24T01:39:05.230231+00:00",
+      "checkedAt": "2026-12-24T19:03:10.319646+00:00",
       "success": true,
       "items": 4
     }
