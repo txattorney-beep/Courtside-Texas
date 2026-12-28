@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T01:27:24.636495+00:00",
+  "checkedAt": "2026-12-28T22:50:18.721842+00:00",
   "articles": [
     {
       "title": "A Texas teen’s heart stopped after years of drinking Monster. The company fought his lawsuit with research it sponsored.",
@@ -146,10 +146,10 @@
       "kind": "Reporting"
     },
     {
-      "title": "26-40393 USA v. Citizen",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40393.0.pdf",
+      "title": "26-70014 Wessinger v. Westcott",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-70014.1.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
     },
@@ -408,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-28T01:27:24.636495+00:00",
+      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-28T01:27:24.636495+00:00",
+      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
       "success": true,
       "items": 7
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-28T01:27:24.636495+00:00",
+      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-28T01:27:24.636495+00:00",
+      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
       "success": true,
-      "items": 29
+      "items": 30
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-28T01:27:24.636495+00:00",
+      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
       "success": true,
       "items": 4
     }
