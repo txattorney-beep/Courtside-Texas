@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T22:50:18.721842+00:00",
+  "checkedAt": "2026-12-29T20:16:11.729212+00:00",
   "articles": [
     {
       "title": "A Texas teen’s heart stopped after years of drinking Monster. The company fought his lawsuit with research it sponsored.",
@@ -146,12 +146,44 @@
       "kind": "Reporting"
     },
     {
-      "title": "26-70014 Wessinger v. Westcott",
-      "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-70014.1.pdf",
+      "title": "25-60280 Olivarez Arreaga v. Blanche",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60280-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-29",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "25-60519 Olivarez Arreaga v. Blanche",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60519-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-29",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "26-30179 DeSelle v. Lafayette City-Parish",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-30179-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-28",
       "category": "Fifth Circuit",
-      "kind": "Unpublished opinion"
+      "kind": "Published opinion"
+    },
+    {
+      "title": "26-40070 Tarver v. Hernandez",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-40070-CV0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-28",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
+    },
+    {
+      "title": "24-30442 USA v. Johnson",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-30442-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-28",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-11332 USA v. Hockridge",
@@ -206,38 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-40755-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-16",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "24-60509 Stanford v. Brandon Nursing",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-60509-CV1.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-16",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-60280 Olivarez Arreaga v. Blanche",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60280-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-15",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-30268 USA v. Sawyer",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-30268-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-15",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-60304 LA Pub Svc Cmsn v. FERC",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60304-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-14",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
     },
@@ -408,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
+      "checkedAt": "2026-12-29T20:16:11.729212+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
+      "checkedAt": "2026-12-29T20:16:11.729212+00:00",
       "success": true,
       "items": 7
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
+      "checkedAt": "2026-12-29T20:16:11.729212+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
+      "checkedAt": "2026-12-29T20:16:11.729212+00:00",
       "success": true,
-      "items": 30
+      "items": 31
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-28T22:50:18.721842+00:00",
+      "checkedAt": "2026-12-29T20:16:11.729212+00:00",
       "success": true,
       "items": 4
     }
