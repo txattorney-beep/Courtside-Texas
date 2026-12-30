@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2026-12-30T02:01:36.137213+00:00",
+  "checkedAt": "2026-12-30T23:35:37.441665+00:00",
   "articles": [
+    {
+      "title": "Man shot by ICE officer in San Antonio reportedly suffers stroke",
+      "url": "https://www.texastribune.org/2026/12/30/san-antonio-ice-shooting-jose-marcos-izaguirre-stroke/",
+      "publisher": "The Texas Tribune",
+      "date": "2026-12-30",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "A Texas teen’s heart stopped after years of drinking Monster. The company fought his lawsuit with research it sponsored.",
       "url": "https://www.texastribune.org/2026/12/24/texas-monster-energy-drink-2018-lawsuit-ruling/",
@@ -138,12 +146,20 @@
       "kind": "Reporting"
     },
     {
-      "title": "Trump administration sues Houston over limits on police cooperation with ICE",
-      "url": "https://www.texastribune.org/2026/12/16/ice-houston-police-cooperation-lawsuit/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-16",
-      "category": "Texas",
-      "kind": "Reporting"
+      "title": "25-20490 USA v. Reyes Flores",
+      "url": "https://www.ca5.uscourts.gov/opinions/unpub/25/25-20490.0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-30",
+      "category": "Fifth Circuit",
+      "kind": "Unpublished opinion"
+    },
+    {
+      "title": "23-60617 Ortega v. Off of the Com of the Curcy",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/23/23-60617-CV1.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-30",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "25-60280 Olivarez Arreaga v. Blanche",
@@ -222,22 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50253-CR0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-18",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "26-50299 Menlo Mueller v. Colony Ins Co",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/26/26-50299-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-17",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "24-10900 X Corp v. Media Matters",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-10900-CV0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-17",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
     },
@@ -408,35 +408,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-30T02:01:36.137213+00:00",
+      "checkedAt": "2026-12-30T23:35:37.441665+00:00",
       "success": true,
       "items": 0
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-30T02:01:36.137213+00:00",
+      "checkedAt": "2026-12-30T23:35:37.441665+00:00",
       "success": true,
       "items": 6
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-30T02:01:36.137213+00:00",
+      "checkedAt": "2026-12-30T23:35:37.441665+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-30T02:01:36.137213+00:00",
+      "checkedAt": "2026-12-30T23:35:37.441665+00:00",
       "success": true,
-      "items": 35
+      "items": 37
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-30T02:01:36.137213+00:00",
+      "checkedAt": "2026-12-30T23:35:37.441665+00:00",
       "success": true,
       "items": 4
     }
