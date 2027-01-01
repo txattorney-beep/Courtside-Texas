@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2026-12-31T20:03:05.096204+00:00",
+  "checkedAt": "2027-01-01T01:58:33.953380+00:00",
   "articles": [
+    {
+      "title": "Texas tax fight",
+      "url": "https://www.courthousenews.com/texas-tax-fight/",
+      "publisher": "Courthouse News Service",
+      "date": "2026-12-31",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Man shot by ICE officer in San Antonio reportedly suffers stroke",
       "url": "https://www.texastribune.org/2026/12/30/san-antonio-ice-shooting-jose-marcos-izaguirre-stroke/",
@@ -138,20 +146,20 @@
       "kind": "Reporting"
     },
     {
-      "title": "Venezuelan man shot by ICE officer in Austin pleads guilty, gets no additional jail time",
-      "url": "https://www.texastribune.org/2026/12/16/texas-austin-ice-shooting-guilty-plea/",
-      "publisher": "The Texas Tribune",
-      "date": "2026-12-16",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
       "title": "26-40126 USA v. Bello",
       "url": "https://www.ca5.uscourts.gov/opinions/unpub/26/26-40126.2.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-31",
       "category": "Fifth Circuit",
       "kind": "Unpublished opinion"
+    },
+    {
+      "title": "24-50846 USA v. Arredondo-Olmos",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-50846-CR0.pdf",
+      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
+      "date": "2026-12-31",
+      "category": "Fifth Circuit",
+      "kind": "Published opinion"
     },
     {
       "title": "23-60617 Ortega v. Off of the Com of the Curcy",
@@ -230,14 +238,6 @@
       "url": "https://www.ca5.uscourts.gov/opinions/pub/24/24-30539-CV0.pdf",
       "publisher": "U.S. Court of Appeals for the Fifth Circuit",
       "date": "2026-12-22",
-      "category": "Fifth Circuit",
-      "kind": "Published opinion"
-    },
-    {
-      "title": "25-50253 USA v. Perez",
-      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-50253-CR0.pdf",
-      "publisher": "U.S. Court of Appeals for the Fifth Circuit",
-      "date": "2026-12-18",
       "category": "Fifth Circuit",
       "kind": "Published opinion"
     },
@@ -352,14 +352,6 @@
       "date": "2026-12-02",
       "category": "Practice",
       "kind": "Bar news"
-    },
-    {
-      "title": "Statement regarding State Bar of Texas websites",
-      "url": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
-      "publisher": "State Bar of Texas",
-      "date": "2026-12-01",
-      "category": "Practice",
-      "kind": "Bar news"
     }
   ],
   "sources": [
@@ -408,35 +400,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2026-12-31T20:03:05.096204+00:00",
+      "checkedAt": "2027-01-01T01:58:33.953380+00:00",
       "success": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2026-12-31T20:03:05.096204+00:00",
+      "checkedAt": "2027-01-01T01:58:33.953380+00:00",
       "success": true,
       "items": 6
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2026-12-31T20:03:05.096204+00:00",
+      "checkedAt": "2027-01-01T01:58:33.953380+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2026-12-31T20:03:05.096204+00:00",
+      "checkedAt": "2027-01-01T01:58:33.953380+00:00",
       "success": true,
-      "items": 33
+      "items": 36
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2026-12-31T20:03:05.096204+00:00",
+      "checkedAt": "2027-01-01T01:58:33.953380+00:00",
       "success": true,
       "items": 3
     }
