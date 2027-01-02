@@ -1,6 +1,14 @@
 {
-  "checkedAt": "2027-01-01T20:13:15.640565+00:00",
+  "checkedAt": "2027-01-02T02:06:11.658405+00:00",
   "articles": [
+    {
+      "title": "Ken Paxton reaches 30-year deal with Trump officials to expand use of floating barriers on border",
+      "url": "https://www.texastribune.org/2027/01/01/texas-immigration-trump-river-buoys-border-rio-grande-paxton/",
+      "publisher": "The Texas Tribune",
+      "date": "2027-01-02",
+      "category": "Texas",
+      "kind": "Reporting"
+    },
     {
       "title": "Texas tax fight",
       "url": "https://www.courthousenews.com/texas-tax-fight/",
@@ -133,14 +141,6 @@
       "title": "Lawsuit accuses Texas family detention center of profiting from unsafe drinking water",
       "url": "https://www.texastribune.org/2026/12/15/texas-detention-center-unsafe-water-corecivic-families-immigration/",
       "publisher": "The Texas Tribune",
-      "date": "2026-12-16",
-      "category": "Texas",
-      "kind": "Reporting"
-    },
-    {
-      "title": "Trump administration sues Houston over order limiting police cooperation with ICE",
-      "url": "https://www.courthousenews.com/trump-administration-sues-houston-over-order-limiting-police-cooperation-with-ice/",
-      "publisher": "Courthouse News Service",
       "date": "2026-12-16",
       "category": "Texas",
       "kind": "Reporting"
@@ -328,30 +328,6 @@
       "date": "2026-12-03",
       "category": "Practice",
       "kind": "Bar news"
-    },
-    {
-      "title": "Sponsored Content: Opinion: Every Freight Broker Now Has a Driver Problem",
-      "url": "https://blog.texasbar.com/2026/12/articles/sponsored-content/sponsored-content-opinion-every-freight-broker-now-has-a-driver-problem/",
-      "publisher": "State Bar of Texas",
-      "date": "2026-12-02",
-      "category": "Practice",
-      "kind": "Bar news"
-    },
-    {
-      "title": "Dallas Volunteer Attorney Program hosts free legal clinics in December",
-      "url": "https://blog.texasbar.com/2026/12/articles/news/dallas-volunteer-attorney-program-hosts-free-legal-clinics-in-december-3/",
-      "publisher": "State Bar of Texas",
-      "date": "2026-12-02",
-      "category": "Practice",
-      "kind": "Bar news"
-    },
-    {
-      "title": "Dallas Bar Association hosts e-clinics in December",
-      "url": "https://blog.texasbar.com/2026/12/articles/news/dallas-bar-association-hosts-e-clinics-in-december-2/",
-      "publisher": "State Bar of Texas",
-      "date": "2026-12-02",
-      "category": "Practice",
-      "kind": "Bar news"
     }
   ],
   "sources": [
@@ -400,35 +376,35 @@
     {
       "source": "Courthouse News Service",
       "feed": "https://www.courthousenews.com/feed/",
-      "checkedAt": "2027-01-01T20:13:15.640565+00:00",
+      "checkedAt": "2027-01-02T02:06:11.658405+00:00",
       "success": true,
       "items": 1
     },
     {
       "source": "The Texas Tribune",
       "feed": "https://feeds.texastribune.org/feeds/main/",
-      "checkedAt": "2027-01-01T20:13:15.640565+00:00",
+      "checkedAt": "2027-01-02T02:06:11.658405+00:00",
       "success": true,
       "items": 4
     },
     {
       "source": "State Bar of Texas",
       "feed": "https://blog.texasbar.com/feed/",
-      "checkedAt": "2027-01-01T20:13:15.640565+00:00",
+      "checkedAt": "2027-01-02T02:06:11.658405+00:00",
       "success": true,
       "items": 10
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/opinions",
-      "checkedAt": "2027-01-01T20:13:15.640565+00:00",
+      "checkedAt": "2027-01-02T02:06:11.658405+00:00",
       "success": true,
       "items": 30
     },
     {
       "source": "U.S. Court of Appeals for the Fifth Circuit",
       "feed": "https://www.ca5.uscourts.gov/feeds/news",
-      "checkedAt": "2027-01-01T20:13:15.640565+00:00",
+      "checkedAt": "2027-01-02T02:06:11.658405+00:00",
       "success": true,
       "items": 3
     }
